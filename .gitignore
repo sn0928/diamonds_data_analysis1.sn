@@ -224,3 +224,5 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 AutogluonModels/
+.venv-gpu/Scripts/debugpy-adapter.exe
+.venv-gpu/
